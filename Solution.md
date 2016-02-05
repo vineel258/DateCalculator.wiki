@@ -14,7 +14,7 @@ TEST CASES (DD/MM/YYYY)
 
 3. 03/01/1989 - 03/08/1983: 1979 days
 
-In fact, I was interested in test case three where the start was later than end date, I have ignored this condition and just made the calculation.
+In fact, I was interested in test case three where the start was later than end date, I have ignored this condition and just made the calculation. However, you can find the solution for this check as well in my ForwardDateCheck branch.
 
 ## Execution
 
